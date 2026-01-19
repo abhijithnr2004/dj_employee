@@ -1,0 +1,19 @@
+###
+GET http://127.0.0.1:8000/employee/
+Accept: application/json
+
+
+###
+POST http://127.0.0.1:8000/employee/
+Content-Type: application/json
+
+{
+    "name": "Meera Nair",
+    "department": "HR",
+    "salary": 40000,
+    "location": "Trivandrum",
+    "experience": 3.0,
+    "age": 28,
+    "email": "meera.nair@example.com",
+    "phone": "9123456780"
+}
